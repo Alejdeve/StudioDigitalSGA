@@ -10,6 +10,13 @@ export interface Task {
   assignee: 'Alejandro' | 'Samuel' | 'Ambos';
   tools: string;
   recommendations: string;
+  deliverableRequirements?: string; // New field for specific submission instructions
+  deliverable?: {
+    name: string;
+    type: string;
+    data?: string; // Base64 data if it's an image
+    url?: string;
+  };
 }
 
 export interface ProjectArea {
